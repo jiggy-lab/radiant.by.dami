@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="radiant.by.dami — bridal, event and editorial makeup artistry in Lagos.">
+<meta name="theme-color" content="#f7f0eb">
+<meta property="og:title" content="radiant.by.dami — Makeup Artistry, Lagos">
+<meta property="og:description" content="Bridal, soft glam and editorial makeup artistry in Lagos.">
+<title>radiant.by.dami — Makeup Artistry, Lagos</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="site-nav" id="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#" aria-label="radiant.by.dami home">radiant<span>.by.dami</span></a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#story">About</a>
+      <a href="#book" class="nav-book">Book</a>
+    </nav>
+    <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#work">Work</a><a href="#services">Services</a><a href="#story">About</a><a href="#book">Book a session</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow reveal">Makeup artistry · Lagos</div>
+      <h1 class="reveal">Radiance,<br><em>done right.</em></h1>
+      <p class="hero-description reveal">Soft glam, bridal beauty and editorial looks — created around your skin, your features and the way you want to feel.</p>
+      <div class="hero-actions reveal">
+        <a class="btn openModalTrigger" href="#book">Book a session</a>
+        <a class="btn secondary" href="#work">Explore the work</a>
+      </div>
+      <div class="hero-note reveal">Agege · Lagos · Nigeria</div>
+    </div>
+    <div class="hero-image reveal">
+      <img src="makeup_images/hero_img.jpg" alt="Beauty portrait with polished makeup">
+      <div class="hero-tag">Beauty, but make it yours.</div>
+    </div>
+  </div>
+</section>
+
+<section class="intro" id="story">
+  <div class="container intro-grid">
+    <div>
+      <div class="eyebrow reveal">The RBD approach</div>
+    </div>
+    <div>
+      <h2 class="reveal">Makeup that still looks like <em>you.</em></h2>
+      <p class="intro-copy reveal">At radiant.by.dami, the goal isn't to hide what makes you beautiful. It's to understand your face, your skin and your occasion — then build a look that photographs beautifully and feels effortless in real life.</p>
+      <div class="signature reveal">radiant, always.</div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow reveal">Selected work</div>
+        <h2 class="reveal">The looks.</h2>
+      </div>
+      <p class="reveal">From barely-there soft glam to full bridal polish. Every face gets a considered finish.</p>
+    </div>
+
+    <div class="filters reveal" aria-label="Portfolio filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="bridal">Bridal</button>
+      <button class="filter" data-filter="glam">Soft glam</button>
+      <button class="filter" data-filter="editorial">Editorial</button>
+    </div>
+
+    <div class="gallery" id="gallery">
+      <div class="gallery-item g1" data-category="bridal" data-caption="Bridal glow">
+        <img src="makeup_images/wedding_dress.jpg" alt="Bridal beauty makeup" loading="lazy">
+        <span class="caption">Bridal glow</span>
+      </div>
+      <div class="gallery-item g2" data-category="glam" data-caption="Soft sculpt">
+        <img src="makeup_images/soft_glam.jpg" alt="Soft glam beauty look" loading="lazy">
+        <span class="caption">Soft sculpt</span>
+      </div>
+      <div class="gallery-item g3" data-category="editorial" data-caption="Editorial beauty">
+        <img src="makeup_images/editorial.jpg" alt="Editorial fashion beauty" loading="lazy">
+        <span class="caption">Editorial beauty</span>
+      </div>
+      <div class="gallery-item g4" data-category="glam" data-caption="Night-out glam">
+        <img src="makeup_images/soft_glam2.jpg" alt="Glamorous beauty portrait" loading="lazy">
+        <span class="caption">Night-out glam</span>
+      </div>
+      <div class="gallery-item g5" data-category="bridal" data-caption="The bride">
+        <img src="makeup_images/wedding_dress3.jpg" alt="Bridal-inspired beauty portrait" loading="lazy">
+        <span class="caption">The bride</span>
+      </div>
+      <div class="gallery-item g6" data-category="editorial" data-caption="Clean beauty">
+        <img src="makeup_images/editorial2.jpg" alt="Clean editorial beauty look" loading="lazy">
+        <span class="caption">Clean beauty</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container services-grid">
+    <div class="services-intro">
+      <div class="eyebrow reveal">Services</div>
+      <h2 class="reveal">Come as you are.<br><em>Leave radiant.</em></h2>
+      <p class="reveal">Straightforward packages for the moments you want to look your absolute best.</p>
+    </div>
+
+    <div class="service-list">
+      <article class="service reveal">
+        <div class="service-top"><h3>Bridal glam</h3><span class="price">₦35,000</span></div>
+        <p>Full bridal makeup with a polished, long-wear finish designed for photographs, ceremony and celebration.</p>
+        <div class="service-meta">Trial included · Touch-up kit</div>
+      </article>
+      <article class="service reveal">
+        <div class="service-top"><h3>Party makeup</h3><span class="price">₦15,000</span></div>
+        <p>Soft glam for birthdays, dinners, weddings, nights out and every occasion worth dressing up for.</p>
+        <div class="service-meta">Approx. 60–90 min</div>
+      </article>
+      <article class="service reveal">
+        <div class="service-top"><h3>Photoshoot glam</h3><span class="price">₦20,000</span></div>
+        <p>Camera-ready makeup tailored to lighting, styling and the mood of your shoot.</p>
+        <div class="service-meta">Long-wear · Camera-ready</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="testimonial">
+  <div class="container">
+    <div class="quote-mark reveal">“</div>
+    <blockquote class="reveal">She made my whole bridal train look flawless — I've never felt more like myself in photos.</blockquote>
+    <cite class="reveal">Chioma · Bride</cite>
+  </div>
+</section>
+
+<section class="booking-wrap" id="book">
+  <div class="container">
+    <div class="booking reveal">
+      <div class="eyebrow" style="color:#e9b5c5">Bookings</div>
+      <h2>Let's get you<br><em>booked.</em></h2>
+      <p>Tell us your date, occasion and the look you're after. We'll take it from there — no complicated forms.</p>
+      <button class="btn openModalTrigger" id="openBookingModal">Book a Session</button>
+      <div class="booking-small">Lagos · By appointment</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">radiant<em>.by.dami</em></div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/radiant.by.dami/" target="_blank" rel="noopener">Instagram</a>
+        <a href="#book" class="openModalTrigger">WhatsApp</a>
+        <a href="#services">Services</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> radiant.by.dami</span>
+      <span>Made for beautiful days.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Portfolio image viewer">
+  <button class="close" id="closeLightbox" aria-label="Close image viewer">×</button>
+  <img id="lightboxImg" src="" alt="">
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<!-- BOOKING FORM MODAL -->
+<div class="booking-modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="booking-modal-content">
+    <button class="close" id="closeBookingModal" aria-label="Close modal">×</button>
+    <h3 id="modalTitle">Book Your Look</h3>
+    <form id="bookingForm">
+      <div class="form-group">
+        <label for="clientName">Your Name</label>
+        <input type="text" id="clientName" required placeholder="e.g. Chioma">
+      </div>
+     <div class="form-group" style="position:relative;">
+  <label for="eventDate">Preferred Date</label>
+  <input type="text" id="eventDate" required placeholder="Select a date" readonly autocomplete="off">
+  <div id="miniCal" class="mini-cal"></div>
+</div>
+      <div class="form-group">
+        <label for="serviceType">Service Required</label>
+        <select id="serviceType" required>
+          <option value="Bridal Glam (₦35,000)">Bridal Glam (₦35,000)</option>
+          <option value="Party Makeup (₦15,000)">Party Makeup (₦15,000)</option>
+          <option value="Photoshoot Glam (₦20,000)">Photoshoot Glam (₦20,000)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="notes">Occasion / Special Notes</label>
+        <textarea id="notes" rows="3" placeholder="Tell us about your event..."></textarea>
+      </div>
+      <button type="submit" class="btn" style="width: 100%;">Continue to WhatsApp ↗</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
